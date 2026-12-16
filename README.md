@@ -9,7 +9,7 @@ git clone --branch v0.6.0 https://github.com/storytold/lightcraft.git && cd ligh
 git apply ../lightcraft-ko-patch/patches/lightcraft-v0.6.0-ko.patch
 ```
 Then build as upstream documents (release builds embed fonts with `CRAFT_FONTS_DIR`).
-Unofficial Windows cross-build: see [artcraft-ko-toolkit](../artcraft-ko-toolkit).
+Unofficial Windows cross-build: see [artcraft-ko-toolkit](https://github.com/lubydubybubu/artcraft-ko-toolkit).
 
 ## What it changes
 New Korean catalog (2,096 strings + 230 formats) with Lightroom Korean terminology (노출, 밝은 영역, 텍스처, 디헤이즈 …); Korean date/number formats.
